@@ -34,7 +34,7 @@ Escopo: Wero1Mercados + Wero1Divulgação. Inspeção read-only de Render/GitHub
 - Contagens read-only: `product_offers=19`, `offers=20`, `partners=2`, `products=19`, `categories=12`, `ops_persistence_probe=62`.
 - Qualidade de `product_offers`: 19 ativas; 0 disponíveis; 0 `provider_verified`; 0 com preço positivo; 0 com comissão positiva; 0 atualizadas nos últimos 7 dias.
 - Eventos comerciais: `clicks=0`, `conversions=0`, `outbound_action_tokens=0`, auditoria=0, ledger=0, visitas de catálogo=0, visitas de landing=0.
-- Probe novo: `paradigma-automation-11-20261128T1711Z-staging`; inserido em `ops_persistence_probe` com propósito explicitamente operacional, sem clique/conversão/venda/comissão/pagamento. Leitura posterior retornou a mesma chave, timestamp e propósito. Total passou de 61 para 62.
+- Probe novo: `paradigma-automation-11-20261128T1718Z-staging`; inserido em `ops_persistence_probe` com propósito explicitamente operacional, sem clique/conversão/venda/comissão/pagamento. Leitura posterior retornou a mesma chave, timestamp e propósito. Total passou de 61 para 62.
 - Snapshots: 0; schedule automático: vazio. Nenhum backup ou restore foi criado.
 - Resultado: persistência SQL staging confirmada por write/read-back dedicado. Não é prova de persistência do serviço Render nem de recuperação/backup.
 
