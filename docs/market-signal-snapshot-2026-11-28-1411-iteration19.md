@@ -13,6 +13,7 @@ Escopo: Wero1Mercados + Wero1Divulgação. Inspeção read-only de Render/GitHub
 - Consulta direta ao ID `dpg-db2h93h7lnhs73ev17og-a`: HTTP 404 / not found. A expiração informada em 05/11/2026 já passou.
 - Eventos: 20 eventos na página mais recente, todos `server_failed` com `nonZeroExit=3`; último em 27/11/2026 18:54 UTC. Há cursor para eventos mais antigos.
 - Logs de aplicação/requisição entre 28/11 16:00–17:15 UTC: 0 linhas.
+- Logs de 27/11 18:43–18:54 UTC mostram repetidas falhas de startup: `psycopg.OperationalError: failed to resolve host 'dpg-db2h93h7lnhs73ev17og-a'`, originadas em `startup → init_db → psycopg.connect`, seguidas de `Application startup failed. Exiting.`
 - CPU, memória, instâncias, HTTP requests e latência na mesma janela: séries vazias.
 - Tentativas HTTP de `/health` em produção e nos dois serviços de staging não foram acessíveis pelo navegador desta execução. Health runtime não comprovado.
 
