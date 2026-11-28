@@ -57,13 +57,19 @@ A consulta SQL foi ajustada aos nomes reais das colunas (`active`, não `is_acti
 | Elegíveis pela regra composta | 0 |
 | `offers` | 20 |
 | Ofertas ativas em `offers` | 19 |
+| Parceiros cadastrados | 2 |
+| Parceiros ativos | 1 |
 | Cliques | 0 |
 | Conversões | 0 |
 | Ledger financeiro | 0 |
 | Auditoria de conversões | 0 |
 | Tokens outbound | 0 |
 
-A consulta de linhas da tabela `partners` falhou com HTTP 401 do conector Neon; portanto, não foi feita afirmação sobre a identidade/atividade individual dos parceiros nesta execução.
+Parceiros retornados por SQL read-only:
+- Amazon Brasil — `amazon.com.br`, ativo.
+- Shopee Brasil — `shopee.com.br`, inativo.
+
+A primeira consulta de linhas da tabela `partners` retornou HTTP 401 do conector Neon; uma repetição read-only foi concluída com sucesso e confirmou os dois registros acima.
 
 ## P0 — GitHub e Double Check
 
@@ -97,7 +103,7 @@ Brand ID `7259526`, fuso `America/Sao_Paulo`.
 - Facebook conectado; TikTok conectado como `@neymaresoltiktok`.
 - Publicações Instagram e Facebook consultadas entre 21 e 28/11: nenhuma linha retornada.
 - Agendamentos entre 28/11 e 06/12: nenhum.
-- SmartLinks/atribuição por campanha: não comprovados.
+- SmartLinks timeline entre 21 e 28/11: nenhuma linha retornada; atribuição por campanha não comprovada.
 
 TikTok, 21–28/11: 25 vídeos, 677 visualizações, 66 likes, 2 comentários, 0 compartilhamentos; alcance não retornado.
 
