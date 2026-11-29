@@ -90,6 +90,18 @@ Workflows consultados por commit:
 
 São testes CI isolados, não prova de runtime Render, identidade do banco staging, backup restaurável ou comportamento HTTP implantado.
 
+### Boundary review — rotas comerciais em `main`
+
+A comparação estática de `main.py` em `main` com a candidata #142 confirmou mais três diferenças operacionais:
+
+- `GET /go/{offer_id}` na base registra visita no carregamento, sem a proteção contra prefetch presente na candidata.
+- `POST /out/{offer_id}` na base grava clique com `channel`/`campaign` fornecidos na requisição, sem token vinculado, uso único ou consumo atômico. A candidata exige token de landing, oferta vinculada, validade de 10 minutos e rejeita replay.
+- A rota GET legada de campanha Amazon na base grava clique durante o GET; a candidata redireciona para `/go/` e não registra clique até a ação explícita.
+
+A proveniência de conversão manual já está fail-closed em `main`: `p0_conversion_gate.reject_unverified_manual_conversion()` sempre rejeita ingestão manual; um bearer administrativo não substitui prova autenticada do parceiro. O adaptador oficial exige objeto de proveniência verificado e identidade de parceiro correspondente.
+
+Essas são constatações de código. Não foram feitos requests às rotas, pois o runtime Render não está liberado e as rotas de saída podem criar eventos de clique.
+
 ### Wero1Divulgação
 
 A branch-base da PR #47 ainda usa `tag1 + tag2 == 0` como único filtro, permitindo a entrada de oferta com apenas um dos sinais positivo.
