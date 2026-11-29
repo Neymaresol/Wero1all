@@ -115,6 +115,11 @@ PR [#50](https://github.com/Neymaresol/Wero1all/pull/50), Draft, aberta, sem mer
 - Status de ranking explicitamente `registered_fail_closed`, sem sugerir liberação comercial.
 - Workflows: 2/2 `success`.
 
+Dependências de branch verificadas:
+- PR #47 está empilhada sobre #39 → #38 → #37; todas permanecem abertas em Draft. A correção de TAG1/TAG2 não é uma PR independente pronta para merge em `main`.
+- PR #50 está empilhada sobre #49 → #45 → #44; todas permanecem abertas em Draft. O ajuste de status depende dessa cadeia.
+- As PRs #142/#143 de Wero1Mercados também são sequenciais: #143 usa #142 como base.
+
 Total das quatro candidatas técnicas: **12 workflows concluídos com sucesso**. Nenhuma PR foi mesclada.
 
 ### Nota de reconciliação — código do deploy staging Wero1Divulgação
