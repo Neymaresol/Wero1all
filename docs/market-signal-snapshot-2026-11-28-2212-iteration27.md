@@ -105,6 +105,16 @@ PR [#50](https://github.com/Neymaresol/Wero1all/pull/50), Draft, aberta, sem mer
 
 Total das quatro candidatas técnicas: **12 workflows concluídos com sucesso**. Nenhuma PR foi mesclada.
 
+### Nota de reconciliação — código do deploy staging Wero1Divulgação
+
+A revisão adicional do commit de staging informado como último deploy Live (`e07b255cd6dd400ee418a8747ad19446723ce430`) mostrou que:
+
+- `wero1divulgacao/intent.py` nesse commit já exige `tag1 > 0` **e** `tag2 > 0` na função consultiva.
+- `POST /api/intent/rank` no mesmo commit retorna lista vazia porque `public_queries` e `trending_topics` recebidos no corpo são `caller_supplied_unverified`; o status é `BLOCKED_NO_AUTHORIZED_SIGNAL_SOURCE`.
+- `GET /api/status` declara `intent_ranking_endpoint=registered_fail_closed`, `publication_enabled=false`, `paid_ads_enabled=false` e catálogo/planejamento bloqueados sem fonte autorizada.
+
+Isso reconcilia a diferença entre a branch-base antiga da PR #47 e o código do commit implantado em staging: a função de pontuação no deploy já tem o filtro independente, mas o endpoint continua fechado por falta de proveniência server-side. É uma inspeção estática do commit, não um teste HTTP atual do Render.
+
 ## P1 — Metricool
 
 Brand ID `7259526`, label `NeyMareSol`, timezone `America/Sao_Paulo`.
