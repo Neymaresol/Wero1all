@@ -64,7 +64,7 @@ Os resultados vieram de execuções individuais de GitHub Actions. O endpoint de
 
 A #142 tem 57 commits e 24 arquivos; a #143 está empilhada sobre a #142. As #47 e #50 também são empilhadas sobre branches de desenvolvimento; não mesclar isoladamente.
 
-Após esta atualização, a PR documental #51 contém 97 commits, 50 arquivos e 5.324 adições. O HEAD anterior tinha um workflow documental aprovado; para o novo commit desta nota, a consulta de workflow-runs retornou lista vazia. O read-back do arquivo foi confirmado, mas não há Double Check CI registrado para este novo commit. Recomenda-se revisão/limpeza de escopo antes de qualquer merge.
+Na primeira inspeção desta execução, antes de adicionar esta nota, a PR #51 tinha 96 commits, 49 arquivos e 5.220 adições. A nota acrescentou um arquivo documental em branch isolada, sem alterar código de produção. Recomenda-se revisão/limpeza de escopo antes de qualquer merge.
 
 ## Wero1Divulgação — staging
 
@@ -101,4 +101,4 @@ Scores são métricas relativas do Metricool, não previsão de alcance, tráfeg
 5. Integrar adaptador server-side autenticado de parceiro e catálogo com disponibilidade, preço, comissão e atualização verificáveis.
 6. Só então habilitar INT.1/INT.2, atribuição e divulgação orgânica. Corrigir a conta Instagram e validar campanhas no Metricool.
 
-O relatório foi gravado em branch documental isolada e relido. Nenhum workflow CI foi retornado para o commit desta nota; a validação ficou limitada ao read-back e à conferência manual do conteúdo. Nenhum deploy, merge, escrita Neon, publicação, anúncio pago, clique, conversão, venda, comissão ou pagamento foi criado nesta execução. Wero1Operário e Wero1Elétrico permaneceram intocados.
+O primeiro retorno da consulta de workflows veio vazio; a reconsulta posterior confirmou o workflow `PARADIGMA P0 Double Check` do commit documental anterior como concluído com sucesso (run 145). O conteúdo foi relido e conferido manualmente. Nenhum deploy, merge, escrita Neon, publicação, anúncio pago, clique, conversão, venda, comissão ou pagamento foi criado nesta execução. Wero1Operário e Wero1Elétrico permaneceram intocados.
