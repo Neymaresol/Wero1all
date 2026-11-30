@@ -77,3 +77,23 @@ Dados de caller, flags, pontuações postadas pelo cliente, impressões, visuali
 - DiscoTok, 21 Nov 2026: [Brazil TikTok shopping hashtags](https://discotok.com/en/blog/brazil-tiktok-trending-hashtags-20261121). Third-party estimate; not an official TikTok analytics export.
 
 **Promotion gate:** No candidate may be published from this snapshot alone. Keep the source URL, capture date, region/period, method, manual-review status and freshness expiry attached to any later signal record. Public/manual observations cannot qualify as INT.1/INT.2, affiliate approval, sale, commission or payment.
+
+## Supplemental manual snapshot — Brazil Black Friday, 2026-11-29
+
+**Status:** manual research update; not ingested into the live ranking, catalog, campaign attribution or INT.1/INT.2.
+
+Folha's report published 27 Nov and updated that evening describes the first 15 hours of Black Friday e-commerce as R$2.70 billion (+5.6% versus the same interval in 2025); the preceding day was reported at R$2.94 billion (+16.1%), with the combined periods totaling R$5.6 billion. It identifies a 11:00–12:00 sales peak and category growth for phones (+14.7%), beauty/perfumery (+13.4%), and air/ventilation (+10.7%). It also reports daily essentials/hygiene and videogames as prominent marketplace items; PS5 demand was linked to GTA 6. Small appliances, fashion/accessories, and home/construction declined in the cited comparison.
+
+| Candidate | Current manual signal | Required next check |
+|---|---|---|
+| Hygiene/household essentials | Toilet paper, moisturizers, fabric softener, shampoo and cleaning products appeared in marketplace highlights | Verify individual SKU, authorized affiliate link, live stock and price |
+| Phones | Category reported +14.7% | Verify current catalog and partner availability; no ranking promotion from category signal alone |
+| Beauty/perfumery | Category reported +13.4% | Verify SKU, authorized partner offer, price, commission and availability |
+| Air/ventilation | Category reported +10.7% | Verify current offers and source freshness |
+| Gaming/consoles | PS5 and consoles mentioned with GTA 6-related demand | Verify product-level listing, authorized link and inventory |
+
+### Source and provenance
+
+- Folha, 27 Nov 2026, updated 21:58: [Black Friday 2026 e-commerce, hygiene and videogames](https://www1.folha.uol.com.br/mercado/2026/11/papel-higienico-e-videogames-sao-destaque-em-vendas-na-black-friday.shtml). Retrieved 2026-11-29. Reported results are market-level and partly based on marketplace statements and Confi/Neotrust survey data.
+
+**Limits:** Market-level sales and search signals are not product-level demand proof, affiliate authorization, partner commission, conversion, payment, or authenticated INT.1/INT.2. Keep the snapshot manual, dated, region-scoped, reviewed and expiring; do not auto-promote offers or publish from this data.
