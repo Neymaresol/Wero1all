@@ -97,3 +97,38 @@ Folha's report published 27 Nov and updated that evening describes the first 15 
 - Folha, 27 Nov 2026, updated 21:58: [Black Friday 2026 e-commerce, hygiene and videogames](https://www1.folha.uol.com.br/mercado/2026/11/papel-higienico-e-videogames-sao-destaque-em-vendas-na-black-friday.shtml). Retrieved 2026-11-29. Reported results are market-level and partly based on marketplace statements and Confi/Neotrust survey data.
 
 **Limits:** Market-level sales and search signals are not product-level demand proof, affiliate authorization, partner commission, conversion, payment, or authenticated INT.1/INT.2. Keep the snapshot manual, dated, region-scoped, reviewed and expiring; do not auto-promote offers or publish from this data.
+
+## Supplemental manual snapshot — Brazil, 2026-11-29 (search interest vs. realized sales)
+
+**Captured:** 2026-11-29T23:20:00-03:00. **Status:** public/manual research only. No ingestion into live TAG1/TAG2, catalog, campaign attribution or INT.1/INT.2.
+
+### Google search-interest observations
+
+Folha's 26 Nov report attributes the following comparisons to Google search data for Brazil:
+- GTA 6 searches: +320% through 24 Nov versus the preceding week.
+- Xbox Series S: +337% and PlayStation 5 Pro: +303% versus the same period in 2025; the cited window is 23–25 Nov.
+- Air conditioning: +87% and fans: +84% week over week; portable air conditioners +343%, window units +323%, split units +125%, and air coolers +117%.
+- Air fryers: -31% year over year; blenders: -16%; creatine: -24%.
+- 3D printers: +159%, electric motorcycles: +140%, Kindle: +46%, e-bikes: +36%, and body splash: +21% year over year.
+- Washer-dryers: +19% year over year; refrigerators: +4%; iPhone 17: +37%; notebooks: +1% year over year and +32% week over week.
+
+These are search-interest comparisons, not unit sales, product-level conversion rates or affiliate intent.
+
+### Reported Black Friday sales (different measurement)
+
+Folha's 28 Nov report, citing Confi/Neotrust, states that Friday 27 Nov generated more than R$5.4 billion in online sales (+3% year over year) and 10.5 million orders (+10.5%). Average order value fell 5.5%, from R$549.83 to R$519.79. Department observations for that Friday:
+- Home appliances: R$794.1 million (+6.1%).
+- Telephony: R$451.8 million (+4.7%).
+- Fashion/accessories: R$418.8 million (+2.4%).
+- Beauty/perfumery: R$293.2 million (+21.2%).
+- Sports/leisure: +11.5%; health: +10.4%; air/ventilation: +7.2%.
+- Electronics: -18.4%; IT/computing: -13.9%; games: -1.2%.
+
+**Important interpretation:** high console search growth (+337%/+303%) coexisted with a reported -1.2% in games sales for the Friday measurement. Search interest and realized sales are different signals and must not be merged into one score or treated as interchangeable.
+
+### Sources and provenance
+
+- Folha, 26 Nov 2026, 19:12: [Google search trends for consoles, cooling, 3D printers and electric mobility](https://www1.folha.uol.com.br/mercado/2026/11/gta-6-faz-buscas-por-consoles-dispararem-na-semana-da-black-friday-veja-os-mais-procurados.shtml). Retrieved 2026-11-29. Source reports Google Brazil search comparisons and periods.
+- Folha C-Level, 28 Nov 2026, 16:33: [Black Friday online sales and category results](https://c-level.folha.uol.com.br/negocios/2026/11/black-friday-movimenta-r-54-bi-em-compras-online-alta-de-3-em-relacao-a-2025.shtml). Retrieved 2026-11-29. Source cites Confi/Neotrust; sales and order metrics are market-level.
+
+**Use boundary:** Candidate categories may inform human-curated TAG1 research only after attaching source, geography, exact comparison window, capture time, reviewer and expiry. Do not derive TAG2 from search or sales reports. TAG2 requires an independent social signal source; Metricool post and SmartLink analytics returned no rows for 2026-11-23 through 2026-11-29 in this run. Do not infer affiliate approval, SKU availability, commission, conversion, payment or INT.1/INT.2 from these reports.
