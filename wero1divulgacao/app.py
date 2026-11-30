@@ -1,4 +1,4 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, Response
 from pydantic import BaseModel, Field
 from datetime import datetime, timezone
 from typing import List
@@ -23,6 +23,21 @@ class IntentRequest(BaseModel):
     public_queries: List[str] = Field(default_factory=list, max_length=100)
     trending_topics: List[str] = Field(default_factory=list, max_length=100)
     limit: int = Field(default=10, ge=1, le=1000)
+
+@app.get("/", include_in_schema=False)
+def root_probe():
+    """Harmless service probe for Render's default root health checks."""
+    return {
+        "status": "ok",
+        "service": "wero1divulgacao",
+        "mode": "staging",
+        "publication_enabled": False,
+    }
+
+@app.head("/", include_in_schema=False)
+def root_head_probe():
+    """Allow HEAD probes without performing commercial or database actions."""
+    return Response(status_code=200)
 
 @app.get("/health")
 def health():
