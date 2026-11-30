@@ -155,3 +155,25 @@ Other reported November figures in the same article:
 - Folha/C-Level, 29 Nov 2026, 23:00: [Cyber Monday forecast and November e-commerce figures](https://c-level.folha.uol.com.br/negocios/2026/11/cyber-monday-a-xepa-da-black-friday-deve-girar-r-18-bi-em-vendas-online-diz-pesquisa.shtml). Retrieved 2026-11-30. Forecast and reported aggregate results attributed to Confi/Neotrust; article discusses payment/discount survey data.
 
 **Gate:** this is aggregate market information and cannot authenticate INT.1/INT.2, affiliate approval, product availability, price, commission, conversion, sale or payment. Keep it manually reviewed, date- and region-scoped, and expire the signal after the event.
+
+
+## Supplemental manual snapshot — consumer protection (Brazil, 2026-11-30)
+
+**Captured:** 2026-11-30 (BRT). **Status:** public/manual editorial signal only; not ingested into TAG1/TAG2, INT.1/INT.2, catalog, attribution, or financial records.
+
+### Official sources
+- Senacon/MJSP, 18 Nov 2026: preventive notifications to major marketplaces and retail organizations asked for evidence of consumer safeguards around fraud, misleading advertising, offer fulfillment, delivery/cancellations, product mismatch, customer support and refunds. The notice also highlights price integrity, affiliate/influencer disclosure, and interface practices such as reset countdowns or unsubstantiated scarcity.
+- Senacon/MJSP, 25 Nov 2026: the “Black Friday nas compras on-line” guide recommends comparing the final price including shipping, fees and interest; checking store reputation and official URLs; scrutinizing extreme discounts; confirming the payment recipient; checking delivery and return/refund terms; and keeping purchase records. The guide also explains the seven-day right of withdrawal for applicable online purchases.
+
+### Editorial/product implications (manual review only)
+- Display total price, shipping, fees, installment/interest terms and delivery estimates only when current and provider-confirmed; otherwise label them unavailable.
+- Clearly identify affiliate/sponsored content.
+- Do not use countdowns, “last units,” “discount verified,” or scarcity claims without current evidence.
+- Add a reputation/official-store check and retain source, capture date, reviewer and expiry.
+
+### Provenance and promotion gate
+This is a government consumer-protection guideline, not demand or trend data. It may inform editorial quality and offer-comparison UX, but must not become TAG1/TAG2 score, INT.1/INT.2 evidence, affiliate approval, availability, conversion, sale, commission or payment. Manual snapshot expires for campaign use on 2026-12-07 unless reviewed again.
+
+### Sources
+- Senacon/MJSP, 18 Nov 2026: [preventive notifications for Black Friday](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-notifica-plataformas-e-varejistas-para-prevenir-problemas-durante-a-black-friday).
+- Senacon/MJSP, 25 Nov 2026: [online shopping safety guide](https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-lanca-cartilha-com-orientacoes-para-compras-seguras-na-black-friday).
