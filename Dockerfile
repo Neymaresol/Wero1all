@@ -3,6 +3,8 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY main.py .
+COPY p0_reconciliation.py .
+COPY p0_commercial_gate.py .
 RUN mkdir -p /app/static /app/data
 COPY index.html /app/static/index.html
 COPY style.css /app/static/style.css
