@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vitrine WERO | Ofertas e soluções</title>
+<meta name="description" content="Encontre produtos e soluções selecionados na vitrine WERO. Consulte as ofertas e compre com segurança no site oficial do parceiro.">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Vitrine WERO | Ofertas e soluções">
+<meta property="og:description" content="Pesquise ofertas e conheça produtos selecionados pela WERO.">
+<meta property="og:type" content="website">
+<style>
+:root{color-scheme:dark;--bg:#07111d;--panel:#101f30;--line:#24384d;--muted:#9bb0c5;--green:#25dc91;--white:#f4f8fc}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#16314a 0,transparent 34%),var(--bg);color:var(--white);font:16px/1.5 Inter,system-ui,Arial,sans-serif}
+header{padding:24px max(5vw,20px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-weight:900;letter-spacing:.12em}.brand span{color:var(--green)}header a{color:var(--green);text-decoration:none}
+main{max-width:1120px;margin:auto;padding:48px 20px 70px}.hero{max-width:760px;margin-bottom:30px}.eyebrow{color:var(--green);font-weight:800;letter-spacing:.14em;font-size:12px}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.04;margin:12px 0}.hero p{color:var(--muted);font-size:18px}
+.search{display:flex;gap:10px;max-width:720px;margin:28px 0 14px}.search input{flex:1;min-width:0;background:#0d1b2a;border:1px solid var(--line);border-radius:12px;padding:16px;color:white;font-size:16px}.search button,.buy{border:0;border-radius:12px;background:var(--green);color:#062016;font-weight:900;padding:14px 20px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.meta{color:var(--muted);font-size:13px;margin:12px 0 26px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:16px}.product{background:linear-gradient(150deg,#13283b,#0c1927);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;min-height:245px}.tag{color:var(--green);font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}.product h2{font-size:21px;line-height:1.2;margin:12px 0}.product p{color:var(--muted);margin:0 0 18px}.product .spacer{flex:1}.product .buy{width:100%;margin-top:16px}.empty{padding:28px;border:1px dashed var(--line);border-radius:16px;color:var(--muted);grid-column:1/-1}
+.info{margin-top:40px;padding:22px;border:1px solid var(--line);border-radius:16px;color:var(--muted)}.info strong{color:var(--white)}footer{border-top:1px solid var(--line);padding:22px 5vw;color:var(--muted);font-size:13px}
+@media(max-width:540px){header{padding:18px 16px}.search{flex-direction:column}.search button{width:100%}main{padding-top:34px}}
+</style>
+</head>
+<body>
+<header><div class="brand">♛ WERO<span>•</span></div><a href="/">Painel operacional ↗</a></header>
+<main>
+<section class="hero"><div class="eyebrow">VITRINE DIGITAL WERO</div><h1>Encontre o que você procura.</h1><p>Pesquise ofertas e conheça produtos selecionados. A WERO facilita a descoberta; a compra é concluída com segurança no site oficial do parceiro.</p></section>
+<form class="search" id="searchForm"><input id="query" type="search" placeholder="Buscar produto, categoria ou solução..." aria-label="Buscar produtos"><button type="submit">Buscar ofertas</button></form>
+<div class="meta" id="count" aria-live="polite">Carregando catálogo autorizado…</div>
+<section class="grid" id="products" aria-live="polite"><div class="empty">Consultando ofertas ativas…</div></section>
+<section class="info"><strong>Como funciona?</strong><br>1. Pesquise e escolha uma oferta na vitrine WERO.<br>2. Clique em “Ver oferta e comprar”.<br>3. Você será direcionado ao checkout oficial do parceiro. O link é rastreado para atribuição da indicação; preço, pagamento, entrega e suporte seguem as regras do parceiro.</section>
+</main>
+<footer>WERO • Vitrine de ofertas afiliadas. A disponibilidade e as condições comerciais são definidas pelo parceiro.</footer>
+<script>
+const list=document.getElementById('products'),count=document.getElementById('count'),query=document.getElementById('query');
+let products=[];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function render(){
+ const q=query.value.trim().toLocaleLowerCase('pt-BR');
+ const rows=products.filter(p=>(p.product_name+' '+(p.niche||'')).toLocaleLowerCase('pt-BR').includes(q));
+ count.textContent=rows.length+' oferta(s) disponível(is)'+(q?' para “'+query.value.trim()+'”':'');
+ list.innerHTML=rows.map(p=>'<article class="product"><span class="tag">'+esc(p.niche||'Oferta WERO')+'</span><h2>'+esc(p.product_name)+'</h2><p>'+(p.price>0?'Preço informado: '+new Intl.NumberFormat('pt-BR',{style:'currency',currency:p.currency||'BRL'}).format(p.price):'Consulte preço e condições no site oficial do parceiro.')+'</p><div class="spacer"></div><a class="buy" rel="nofollow sponsored" href="/go/'+encodeURIComponent(p.id)+'?channel=vitrine&campaign=loja-wero&robot_id=WERO1-STOREFRONT&creative=product-'+encodeURIComponent(p.id)+'">Ver oferta e comprar ↗</a></article>').join('')||'<div class="empty">Nenhuma oferta ativa corresponde à sua busca. Tente outro termo ou volte mais tarde.</div>';
+}
+document.getElementById('searchForm').addEventListener('submit',e=>{e.preventDefault();render()});
+query.addEventListener('input',render);
+fetch('/api/storefront',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(d=>{products=Array.isArray(d.products)?d.products:[];render()}).catch(()=>{count.textContent='Catálogo temporariamente indisponível';list.innerHTML='<div class="empty">Não foi possível carregar as ofertas agora. Tente novamente mais tarde.</div>'});
+</script>
+</body></html>
