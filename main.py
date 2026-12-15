@@ -505,6 +505,25 @@ async def webhook(provider:str,request:Request):
     c.commit(); c.close()
     return {"accepted":True,"duplicate":False,"event_id":event_id,"transaction_id":transaction or None,"event":event,"test":test,"financial_counted":bool(transaction and not test and event in SALE_EVENTS)}
 
+
+
+@app.get("/api/storefront")
+def storefront():
+    """Public, read-only product projection. Affiliate URLs stay server-side."""
+    c=db()
+    try:
+        rows=c.execute("""SELECT id,provider,product_id,product_name,niche,price,currency
+            FROM offers WHERE active=1 ORDER BY product_name COLLATE NOCASE""").fetchall()
+        return {"store":"WERO","count":len(rows),"products":[dict(r) for r in rows],
+            "checkout_rule":"Purchase is completed on the official affiliate partner checkout.",
+            "tracking":"All product CTAs pass through /go/{offer_id}; affiliate URLs are never exposed by this endpoint."}
+    finally:
+        c.close()
+
+@app.get("/vitrine")
+def storefront_page():
+    return FileResponse("/app/static/vitrine.html")
+
 app.mount("/static",StaticFiles(directory="/app/static"),name="static")
 @app.get("/")
 def dashboard():return FileResponse("/app/static/index.html")
