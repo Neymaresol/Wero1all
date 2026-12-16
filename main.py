@@ -3,6 +3,7 @@ from datetime import datetime, timezone
 from fastapi import FastAPI, Request, HTTPException, Header
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
+from finance_control import router as finance_router
 
 VERSION="1.9.0"
 DB=os.getenv("DB_PATH","/app/data/wero1.db")
@@ -15,6 +16,7 @@ AMAZON_CREATOR_CREDENTIAL_SECRET=os.getenv("AMAZON_CREATOR_CREDENTIAL_SECRET",""
 AMAZON_MARKETPLACE="www.amazon.com.br"
 AMAZON_BOOTSTRAP_LINK="https://amzn.to/4rQF28a"
 app=FastAPI(title="Wero1 Operario",version=VERSION)
+app.include_router(finance_router)
 BOOT_MONO=time.monotonic()
 PERF_MODE=os.getenv("WERO_PERFORMANCE_MODE","game").lower()
 PERF={"requests":0,"errors":0,"latency_ms_ema":0.0}
